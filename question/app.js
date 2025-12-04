@@ -5,3 +5,12 @@ console.log("私のニックネームは" + nickname + "です。年齢は" + ag
 let languages = ["JavaScript", "PHP", "Ruby", "Python", "Go"];
 
 console.log(`私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`);
+
+let user = {
+  name: 'John',
+  age: 26,
+  bloodType: 'A',
+  favorite: 'card'
+};
+
+console.log("変数userの年齢は" + user.age + "歳です。");
