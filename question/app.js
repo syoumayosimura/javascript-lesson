@@ -36,3 +36,15 @@ let playerList = [
 console.log("おすすめのゲームは" + playerList[1].favorites[1] + "です。");
 
 console.log("playerListのageの平均は" + ((playerList[0].age + playerList[1].age + playerList[2].age) / playerList.length) + "歳です。");
+
+function sayHello() {
+  console.log("Hello");
+}
+
+sayHello();
+
+let sayWorld = function() {
+  console.log("World");
+}
+
+sayWorld();
