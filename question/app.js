@@ -1,20 +1,22 @@
+//Question 1
 let nickname = "ヨッシー";
 let age = 24;
 console.log("私のニックネームは" + nickname + "です。年齢は" + age + "歳です。");
 
+//Question 2
 let languages = ["JavaScript", "PHP", "Ruby", "Python", "Go"];
-
 console.log(`私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`);
 
+//Question 3
 let user = {
   name: 'John',
   age: 26,
   bloodType: 'A',
   favorite: 'card'
 };
-
 console.log("変数userの年齢は" + user.age + "歳です。");
 
+//Question 4
 let playerList = [
   {
     name: 'John',
@@ -32,31 +34,30 @@ let playerList = [
     favorites: ['Football', 'Smash Bros.'],
   },
 ];
-
 console.log("おすすめのゲームは" + playerList[1].favorites[1] + "です。");
 
+//Question 5
 console.log("playerListのageの平均は" + ((playerList[0].age + playerList[1].age + playerList[2].age) / playerList.length) + "歳です。");
 
+//Question 6
 function sayHello() {
   console.log("Hello");
 }
-
 sayHello();
-
 let sayWorld = function() {
   console.log("World");
 }
-
 sayWorld();
 
+//Question 7
 user.birthday = '2000-09-27';
 user.sayHello = function() {
   console.log("Hello!");
 }
-
 console.log("userオブジェクトの誕生日は" + user.birthday + "です。");
 user.sayHello();
 
+//Question 8
 let calc = {};
 calc.add = function(x, y) {
   return x + y;
@@ -74,3 +75,9 @@ console.log("2 + 5 = " + calc.add(2, 5));
 console.log("15 - 5 = " + calc.subtract(15, 5));
 console.log("7 * 7 = " + calc.multiply(7, 7));
 console.log("20 / 4 = " + calc.divide(20, 4));
+
+//Question 9
+function remainder(x, y) {
+  return x % y;
+}
+console.log("5を3で割った余りは" + remainder(5, 3) + "です。");
