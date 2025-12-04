@@ -56,3 +56,21 @@ user.sayHello = function() {
 
 console.log("userオブジェクトの誕生日は" + user.birthday + "です。");
 user.sayHello();
+
+let calc = {};
+calc.add = function(x, y) {
+  return x + y;
+}
+calc.subtract = function(x, y) {
+  return x - y;
+}
+calc.multiply = function(x, y) {
+  return x * y;
+}
+calc.divide = function(x, y) {
+  return x / y;
+}
+console.log("2 + 5 = " + calc.add(2, 5));
+console.log("15 - 5 = " + calc.subtract(15, 5));
+console.log("7 * 7 = " + calc.multiply(7, 7));
+console.log("20 / 4 = " + calc.divide(20, 4));
