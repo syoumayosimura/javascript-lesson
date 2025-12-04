@@ -81,3 +81,11 @@ function remainder(x, y) {
   return x % y;
 }
 console.log("5を3で割った余りは" + remainder(5, 3) + "です。");
+
+//Question 10
+/*function foo() {
+  let x = 1;
+}
+console.log(x);*/
+//変数xがconsole.logで実行されない理由は、変数xが関数fooの中で宣言されていて、スコープの範囲が関数の中のみになっているからです。
+// そのためconsole.logからは未定義の変数として見られてエラーを出します。
