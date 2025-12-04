@@ -14,3 +14,23 @@ let user = {
 };
 
 console.log("変数userの年齢は" + user.age + "歳です。");
+
+let playerList = [
+  {
+    name: 'John',
+    age: 26,
+    favorites: ['Card Game', 'Basket Ball', 'Programming'],
+  },
+  {
+    name: 'Bob',
+    age: 33,
+    favorites: ['Tinder', 'The Legend of Zelda'],
+  },
+  {
+    name: 'Michael',
+    age: 22,
+    favorites: ['Football', 'Smash Bros.'],
+  },
+];
+
+console.log("おすすめのゲームは" + playerList[1].favorites[1] + "です。");
