@@ -48,3 +48,11 @@ let sayWorld = function() {
 }
 
 sayWorld();
+
+user.birthday = '2000-09-27';
+user.sayHello = function() {
+  console.log("Hello!");
+}
+
+console.log("userオブジェクトの誕生日は" + user.birthday + "です。");
+user.sayHello();
