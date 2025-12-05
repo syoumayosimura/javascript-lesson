@@ -106,3 +106,13 @@ function printName(firstName, formatter) {
 }
 const addIntro = (name) => '私の名前は' + name + 'です。';
 printName('吉村', addIntro);
+
+//応用Question 3
+let num = Math.floor(Math.random() * 3) - 1;
+if (num > 0) {
+  console.log("num is greater than 0");
+} else if (num < 0) {
+  console.log("num is less than 0");
+} else {
+  console.log("num is 0");
+}
