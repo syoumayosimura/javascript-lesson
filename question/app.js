@@ -1,13 +1,13 @@
-//Question 1
+//基礎Question 1
 let nickname = "ヨッシー";
 let age = 24;
 console.log("私のニックネームは" + nickname + "です。年齢は" + age + "歳です。");
 
-//Question 2
+//基礎Question 2
 let languages = ["JavaScript", "PHP", "Ruby", "Python", "Go"];
 console.log(`私の好きな言語は${languages[0]}です。次は${languages[3]}を勉強してみたいです。`);
 
-//Question 3
+//基礎Question 3
 let user = {
   name: 'John',
   age: 26,
@@ -16,7 +16,7 @@ let user = {
 };
 console.log("変数userの年齢は" + user.age + "歳です。");
 
-//Question 4
+//基礎Question 4
 let playerList = [
   {
     name: 'John',
@@ -36,10 +36,10 @@ let playerList = [
 ];
 console.log("おすすめのゲームは" + playerList[1].favorites[1] + "です。");
 
-//Question 5
+//基礎Question 5
 console.log("playerListのageの平均は" + ((playerList[0].age + playerList[1].age + playerList[2].age) / playerList.length) + "歳です。");
 
-//Question 6
+//基礎Question 6
 function sayHello() {
   console.log("Hello");
 }
@@ -49,7 +49,7 @@ let sayWorld = function() {
 }
 sayWorld();
 
-//Question 7
+//基礎Question 7
 user.birthday = '2000-09-27';
 user.sayHello = function() {
   console.log("Hello!");
@@ -57,7 +57,7 @@ user.sayHello = function() {
 console.log("userオブジェクトの誕生日は" + user.birthday + "です。");
 user.sayHello();
 
-//Question 8
+//基礎Question 8
 let calc = {};
 calc.add = function(x, y) {
   return x + y;
@@ -76,16 +76,26 @@ console.log("15 - 5 = " + calc.subtract(15, 5));
 console.log("7 * 7 = " + calc.multiply(7, 7));
 console.log("20 / 4 = " + calc.divide(20, 4));
 
-//Question 9
+//基礎Question 9
 function remainder(x, y) {
   return x % y;
 }
 console.log("5を3で割った余りは" + remainder(5, 3) + "です。");
 
-//Question 10
+//基礎Question 10
 /*function foo() {
   let x = 1;
 }
 console.log(x);*/
 //変数xがconsole.logで実行されない理由は、変数xが関数fooの中で宣言されていて、スコープの範囲が関数の中のみになっているからです。
 // そのためconsole.logからは未定義の変数として見られてエラーを出します。
+
+//応用Question 1
+let randamNum = Math.floor(Math.random() * 10) + 1;
+console.log("1から10までのランダムな整数を出力します。今回は" + randamNum + "です。");
+
+//応用Question 2-1
+function HelloWorld() {
+  console.log("Hello World!");
+}
+setTimeout(HelloWorld, 3000);
