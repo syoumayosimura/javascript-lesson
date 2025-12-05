@@ -99,3 +99,10 @@ function HelloWorld() {
   console.log("Hello World!");
 }
 setTimeout(HelloWorld, 3000);
+
+//応用Question 2-2
+function printName(firstName, formatter) {
+  console.log(formatter(firstName));
+}
+const addIntro = (name) => '私の名前は' + name + 'です。';
+printName('吉村', addIntro);
